@@ -48,3 +48,40 @@ class Solution:
                 else:
                     return total
         return closet
+
+
+# first of all what is a closet?
+# Closest means nearest or having the smallest difference.
+
+# In this DSA problem, we need to find the sum of three array elements that is nearest to the given target.
+
+# Example
+# arr = [1, 2, 4, 7, 9]
+# target = 10
+
+# Suppose we find these three possible triplet sums:
+
+# Triplet
+
+
+# The closest sum is 10, because its difference from the target is zero.
+
+# Another example
+# Target = 10
+
+# Sum 8 → Difference 2
+
+# Sum 11 → Difference 1
+
+# Sum 15 → Difference 5
+
+# Here, 11 is the closest because its difference is the smallest.
+
+# Remember
+# Closest = Nearest
+
+# abs(sum - target) = Distance between the sum and target.
+
+# Smaller distance = Closer answer.
+
+# In simple words, we don't need the exact target. We need the triplet sum that comes nearest to it.
