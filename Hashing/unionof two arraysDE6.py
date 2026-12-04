@@ -26,3 +26,23 @@ class Solution:
         res = c | d
 
         return list(res)  # Convert the set into a list
+
+#(hash solution)
+class Solution:
+    def findUnion(self, a: list[int], b: list[int]) -> list[int]:
+        seen = {}
+        result = []
+
+        # Add unique elements from array a
+        for num in a:
+            if num not in seen:
+                seen[num] = True#seen.add(num)  # Equivalent to seen[num] = True
+                result.append(num)
+
+        # Add unique elements from array b
+        for num in b:
+            if num not in seen:
+                seen[num] = True#Run seen[1] = True $\rightarrow$ seen becomes {1: True}.
+                result.append(num)
+
+        return result

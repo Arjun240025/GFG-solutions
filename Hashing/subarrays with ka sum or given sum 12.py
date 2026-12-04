@@ -30,3 +30,6 @@ class Solution:
         #Yes! Exactly. It uses the existing frequency (number of occurrences) of the need value in the dictionary
             freq[curr_sum]=freq.get(curr_sum,0)+1
         return count
+# count+=freq.get(need,0)-Yes, you've got it!
+
+# Whenever the need value (curr_sum - k) matches a running sum already stored in freq, it means a valid subarray ending at the current index has been found—and count increases by how many times that need sum occurred earlier.

@@ -25,3 +25,16 @@ class Solution:
         res = c & d  # Find common elements in both sets
 
         return list(res)  # Convert set into list
+
+#(hash solution)
+class Solution:
+    def intersection(self, a: list[int], b: list[int]) -> list[int]:
+        seen_a = set(a)  # Store unique elements from a
+        result = []
+
+        for num in b:
+            if num in seen_a:       # O(1) lookup
+                result.append(num)
+                seen_a.remove(num)  # Prevent adding duplicates from b
+
+        return result

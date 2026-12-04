@@ -20,6 +20,6 @@ class Solution:
         for i in arr:
             freq[i]=freq.get(i,0)+1
         for i in range(len(arr)):
-            if freq[arr[i]]==1:
+            if freq[arr[i]]==1:#freq[arr[i]]==1 checks if the frequency of the current element arr[i] is equal to 1, which means it is a non-repeating element. If this condition is true, it returns that element as the first non-repeating element in the array.
                 return arr[i]
         return 0
