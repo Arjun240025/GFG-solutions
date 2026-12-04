@@ -26,7 +26,7 @@ class Solution:
                 total = arr[i] + arr[left] + arr[right]
 
                 if total < sum:
-                    count += right - left
+                    count += right - left#imp line in this prb
                     left += 1
                 else:
                     right -= 1

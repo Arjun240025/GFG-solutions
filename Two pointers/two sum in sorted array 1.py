@@ -16,6 +16,8 @@
 # Output: [3, 4]
 # Explanation: Since arr[2] + arr[3] = 4 + 6 = 10 equals the target, return their 1-based indices : [3, 4]
 
+
+#(best approach)(two pointer approach)for two sum
 class Solution:
     def twoSum(self, arr, target):
         left=0

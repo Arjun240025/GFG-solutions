@@ -68,3 +68,5 @@ class Solution:
 
         # So your understanding is correct! Just remember that when left_value == right_value, we need a separate calculation using combinations rather than multiplying the two counts.
                 
+
+# n = right - left + 1Counts how many identical elements sit in that range [left..right] inclusive.For left = 1 and right = 3: n = 3 - 1 + 1 = 3 (there are three 3s).count += (n * (n - 1)) // 2Uses the combination formula $\binom{n}{2} = \frac{n(n - 1)}{2}$ to calculate how many unique pairs you can form from $n$ identical elements.For n = 3 ([3, 3, 3] at indices 1, 2, 3):$$\frac{3 \times (3 - 1)}{2} = \frac{6}{2} = 3 \text{ pairs} \rightarrow (1, 2),\ (1, 3),\ (2, 3)$$
